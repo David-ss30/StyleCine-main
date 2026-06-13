@@ -74,7 +74,6 @@ section{
 }
 .banner_filme{
     background-color: white;
-    border: 1 solid red;
     width: 300px;
     height: 600px;
     border-radius: 20px;
@@ -164,7 +163,7 @@ section{
     justify-content: start;
     align-items: flex-start;
     padding-top: 40px;
-    gap: 32px;
+    gap: 60px;
 }
 .links{
     display: flex;
@@ -213,6 +212,7 @@ footer{
     height: 601px;
     display: flex;
     flex-direction: column;
+    padding-top: 250px;
 }
 .linkes{
     display: flex;
@@ -233,5 +233,11 @@ hr{
     flex-direction: column;
     justify-items: center;
     align-items: center;
+}
+.banner_filme{
+    background-color: white;
+    width: 200px;
+    height: 500px;
+    border-radius: 20px;
 }
 }
