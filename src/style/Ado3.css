@@ -1,0 +1,237 @@
+body{
+    background-color: black;
+}
+section{
+    width: 100%;
+    height: 72px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 64px;
+    padding-right: 64px;
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+
+}
+.links > a{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+}
+.Logo{
+    width: 84px;
+    height: 36px;
+}
+.botoes{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    
+}
+.botoes > button{
+    border: 1px solid rgb(0, 0, 0);
+    width: 88px;
+    height: 40px;
+}
+.color{
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+.heroheaders{
+    width: 100%;
+    height: 1153px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+}
+.heroheaders > h1{
+    font-size: 56px;
+    max-width: 800px;
+    text-align: center;
+    color: white;
+    
+}
+.heroheaders > p{
+    font-size: 18px;
+    max-width: 770px;
+    text-align: center;
+    color: white;
+}
+.carossel_filmes{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 80px;
+}
+.banner_filme{
+    background-color: white;
+    border: 1 solid red;
+    width: 300px;
+    height: 600px;
+    border-radius: 20px;
+}
+.banner_filme > p{
+    color: white;
+}
+.banner_filme > img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.textinho{
+    font-size: 12px;
+}
+
+.uniao{
+display: flex;
+flex-direction: row;
+gap: 20px;
+align-items: center;
+}
+.uniao > input{
+    background-color: white;
+    color: white;
+    border: 1px solid black;
+    width: 396px;
+    height: 48px;
+}
+.uniao > button{
+    border: 1px solid white;
+    color: white;
+    background: black;
+    width: 88px;
+    height: 40px;
+}
+footer{
+    width: 100%;
+    height: 411px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+footer > img{
+    width: 84px;
+    height: 36px;
+}
+.linkes{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-size: 14px;
+}
+.linkes > a{
+    color: rgb(255, 255, 255);
+}
+hr{
+    border: 0.5px solid rgb(255, 255, 255);
+    width: 1400px;
+}
+.links_footer{
+    display: flex;
+    flex-direction: row;
+    gap: 20px
+}
+.tanana{
+    color: black;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.links_footer > p{
+    color: white;
+}
+.tanana > a{
+    color: rgb(255, 255, 255);
+}
+@media (max-width:769px){
+section{
+    width: 100%;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: flex-start;
+    padding-top: 40px;
+    gap: 32px;
+}
+.links{
+    display: flex;
+    flex-direction: column;
+}
+.botoes{
+    width: 298px;
+    height: 40px;
+}
+.heroheaders{
+    width: 100%;
+    height: 836.44px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.heroheaders > h1{
+    font-size: 40px;
+}
+.heroheaders > p{
+    font-size: 18px;
+}
+.heroheaders > img{
+    width: 335px;
+    height: 188.44px;
+}
+.uniao{
+    display: flex;
+    flex-direction: column;
+}
+.uniao > input{
+    width: 335px;
+    height: 48px;
+}
+.uniao > button{
+    width: 335px;
+    height: 48px;
+}
+.textinho{
+    text-align: 12px;
+}
+footer{
+    width: 100%;
+    height: 601px;
+    display: flex;
+    flex-direction: column;
+}
+.linkes{
+    display: flex;
+    flex-direction: column;
+}
+
+hr{
+    border: 0.5px solid black;
+    width: 290px;
+}
+.links_footer{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+}
+.tanana{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+}
+}
